@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>LakshPE | Android Download</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      background: #080912;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #ffffff;
+      background:
+        radial-gradient(circle at top right, rgba(139, 62, 255, 0.28), transparent 34%),
+        linear-gradient(180deg, #0a0b15 0%, #100b20 55%, #080912 100%);
+    }
+
+    .page {
+      width: min(100%, 520px);
+      margin: 0 auto;
+      padding: 18px 12px 32px;
+    }
+
+    .app-card {
+      overflow: hidden;
+      border: 1px solid rgba(170, 105, 255, 0.25);
+      border-radius: 22px;
+      background: rgba(10, 9, 22, 0.94);
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.34);
+    }
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 18px 16px 16px;
+}
+
+.logo {
+  width: 68px;
+  height: 68px;
+  flex: 0 0 68px;
+  border-radius: 18px;
+  object-fit: cover;
+  opacity: 0.96;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 27px;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+.brand-intro {
+  width: calc(100% - 28px);
+  margin: 8px auto 18px;
+  padding: 12px 14px;
+  text-align: center;
+  border-radius: 14px;
+  background: rgba(19, 14, 34, 0.88);
+  border: 1px solid rgba(167, 96, 255, 0.2);
+}
+
+.brand-intro h2 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.3;
+  color: #c879ff;
+}
+
+.brand-intro-en {
+  margin: 6px 0 0;
+  font-size: 11px;
+  line-height: 1.45;
+  color: #f0edf5;
+}
+
+.brand-intro-hi {
+  margin: 4px 0 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #d8d1e2;
+}
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid rgba(255,255,255,.08);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .stat {
+      padding: 15px 6px;
+      text-align: center;
+    }
+
+    .stat + .stat {
+      border-left: 1px solid rgba(255,255,255,.08);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 12px;
+      line-height: 1.25;
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 5px;
+      font-size: 10px;
+      color: #9d96ac;
+    }
+
+    .content {
+      padding: 14px 12px 20px;
+    }
+
+    .media-card {
+      overflow: hidden;
+      margin-bottom: 16px;
+      border: 1px solid rgba(159, 92, 255, .25);
+      border-radius: 16px;
+      background: #080a13;
+    }
+
+    .media-card video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #000;
+    }
+
+    .description {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 11px;
+    }
+
+    .language {
+      min-width: 0;
+    }
+
+    .language + .language {
+      padding-left: 10px;
+      border-left: 1px solid rgba(255,255,255,.08);
+    }
+
+    .language h3 {
+      margin: 0 0 5px;
+      color: #bb73ff;
+      font-size: 10px;
+      line-height: 1.25;
+    }
+
+    .language p {
+      margin: 0;
+      font-size: 9px;
+      line-height: 1.45;
+      color: #d5cfdd;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 5px;
+      margin: 4px 0 18px;
+    }
+
+    .gallery img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: 9px;
+      border: 1px solid rgba(185, 112, 255, .28);
+    }
+
+    .download-box {
+      padding: 14px;
+      border: 1px solid rgba(166, 93, 255, .28);
+      border-radius: 16px;
+      background: rgba(28, 18, 48, .86);
+    }
+
+    .download-box h2 {
+      margin: 0 0 12px;
+      font-size: 17px;
+      color: #bc70ff;
+    }
+
+    .download-copy {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .download-copy > div + div {
+      padding-left: 10px;
+      border-left: 1px solid rgba(255,255,255,.08);
+    }
+
+    .download-copy h3 {
+      margin: 0 0 6px;
+      font-size: 10px;
+      color: #c47cff;
+    }
+
+    .download-copy p {
+      margin: 4px 0;
+      font-size: 9px;
+      line-height: 1.45;
+      color: #d7d1df;
+    }
+
+    .download-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 52px;
+      margin-top: 14px;
+      padding: 10px 16px;
+      border-radius: 13px;
+      color: #fff;
+      text-decoration: none;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 800;
+      background: linear-gradient(90deg, #744cff, #c83ee8);
+      box-shadow: 0 12px 30px rgba(119, 65, 255, .3);
+    }
+
+    .official {
+      margin-top: 14px;
+      padding: 11px;
+      border-radius: 13px;
+      text-align: center;
+      background: rgba(255,255,255,.035);
+    }
+
+    .official strong {
+      display: block;
+      font-size: 10px;
+    }
+
+    .official span {
+      display: block;
+      margin-top: 4px;
+      color: #bdb6c8;
+      font-size: 9px;
+    }
+
+    @media (max-width: 380px) {
+      .page {
+        padding-left: 8px;
+        padding-right: 8px;
+      }
+
+      .header {
+        gap: 12px;
+        padding: 18px 13px;
+      }
+
+      .logo {
+        width: 74px;
+        height: 74px;
+        flex-basis: 74px;
+      }
+
+      .brand h1 {
+        font-size: 27px;
+      }
+
+      .gallery {
+        gap: 4px;
+      }
+    }
+    .hero-cross {
+  position: relative;
+  width: calc(100% - 24px);
+  height: 235px;
+  margin: 8px auto 18px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #0a0814;
+}
+
+.hero-cross-image {
+  position: absolute;
+  width: 57%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 12px 26px rgba(0,0,0,.35);
+  opacity: .72;
+  transition:
+    opacity .55s ease,
+    transform .55s ease,
+    z-index .1s;
+}
+
+.position-1 {
+  left: 4%;
+  top: 15px;
+  transform: rotate(-5deg);
+}
+
+.position-2 {
+  right: 4%;
+  top: 22px;
+  transform: rotate(5deg);
+}
+
+.position-3 {
+  left: 10%;
+  bottom: 12px;
+  transform: rotate(3deg);
+}
+
+.position-4 {
+  right: 10%;
+  bottom: 8px;
+  transform: rotate(-3deg);
+}
+
+.hero-cross-image.is-front {
+  z-index: 10;
+  opacity: 1;
+  transform: rotate(0deg) scale(1.03);
+}
+.back-link {
+  display: inline-block;
+  margin: 14px 18px 4px;
+  color: #d6c7ff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+  </style>
+</head>
+
+<body>
+  <a class="back-link" href="../a-page/index.html">
+  ← BACK TO PREVIEW
+</a>
+
+  <main class="page">
+    <article class="app-card">
+
+      <header class="header">
+        <img
+          class="logo"
+          src="./assets/lakshpe-icon.png"
+          alt="LakshPE"
+        />
+
+        <div class="brand">
+          <h1>LakshPE</h1>
+        </div>
+      </header>
+      <section class="hero-cross">
+  <img src="./assets/posters/hero-01.jpg" class="hero-cross-image position-1 is-front" alt="LakshPE visual 1">
+  <img src="./assets/posters/hero-02.jpg" class="hero-cross-image position-2" alt="LakshPE visual 2">
+  <img src="./assets/posters/hero-03.jpg" class="hero-cross-image position-3" alt="LakshPE visual 3">
+  <img src="./assets/posters/hero-04.jpg" class="hero-cross-image position-4" alt="LakshPE visual 4">
+</section>
+<section class="brand-intro">
+  <h2>LakshPE Entertainment</h2>
+  <p class="brand-intro-en">
+    Entertainment · International Stories
+  </p>
+
+  <p class="brand-intro-hi">
+    मनोरंजन · अंतरराष्ट्रीय कहानियाँ
+  </p>
+</section>
+ <div class="content">
+
+        <section class="media-card">
+          <video
+            controls
+            playsinline
+            preload="metadata"
+          >
+            <source
+              src="./assets/videos/b-video-01.mp4"
+              type="video/mp4"
+            />
+          </video>
+
+          <div class="description">
+            <div class="language">
+              <h3>ENGLISH</h3>
+              <p>
+                Discover a new LakshPE story through a short visual preview.
+              </p>
+            </div>
+
+            <div class="language">
+              <h3>हिन्दी (HINDI)</h3>
+              <p>
+                एक छोटी दृश्य झलक के माध्यम से LakshPE की नई कहानी खोजें।
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="media-card">
+          <video
+            controls
+            playsinline
+            preload="metadata"
+          >
+            <source
+              src="./assets/videos/b-video-02.mp4"
+              type="video/mp4"
+            />
+          </video>
+
+          <div class="description">
+            <div class="language">
+              <h3>ENGLISH</h3>
+              <p>
+                Continue the experience with another short preview from LakshPE.
+              </p>
+            </div>
+
+            <div class="language">
+              <h3>हिन्दी (HINDI)</h3>
+              <p>
+                LakshPE की एक और छोटी झलक के साथ अनुभव को आगे बढ़ाएँ।
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="gallery">
+          <img src="./assets/posters/b-gallery-01.jpg" alt="LakshPE visual 1" />
+          <img src="./assets/posters/b-gallery-02.jpg" alt="LakshPE visual 2" />
+          <img src="./assets/posters/b-gallery-03.jpg" alt="LakshPE visual 3" />
+          <img src="./assets/posters/b-gallery-04.jpg" alt="LakshPE visual 4" />
+        </section>
+
+        <section class="download-box">
+          <h2>DOWNLOAD LAKSHPE</h2>
+
+          <div class="download-copy">
+            <div>
+              <h3>ENGLISH</h3>
+              <p>Download the LakshPE Android APK directly from this page.</p>
+              <p>Tap the download button below to get the official LakshPE installation file.</p>
+              <p>Install the APK on your Android device after the download is complete.</p>
+            </div>
+
+            <div>
+              <h3>हिन्दी (HINDI)</h3>
+              <p>इस पेज से LakshPE Android APK सीधे डाउनलोड करें।</p>
+              <p>आधिकारिक LakshPE इंस्टॉलेशन फ़ाइल प्राप्त करने के लिए नीचे दिए गए डाउनलोड बटन पर टैप करें।</p>
+              <p>डाउनलोड पूरा होने के बाद APK फ़ाइल को अपने Android डिवाइस पर इंस्टॉल करें।</p>
+            </div>
+          </div>
+
+<a
+  class="download-button"
+  href="#"
+  aria-disabled="true"
+>
+  DOWNLOAD LAKSHPE APK
+</a>      
+  </section>
+
+        <div class="official">
+          <strong>Official LakshPE Android Download Page</strong>
+          <span>आधिकारिक LakshPE Android डाउनलोड पेज</span>
+        </div>
+
+      </div>
+    </article>
+  </main>
+  <script>
+  const heroImages = document.querySelectorAll(".hero-cross-image");
+
+  if (heroImages.length > 0) {
+    let heroIndex = 0;
+
+    heroImages.forEach((image, index) => {
+      image.classList.toggle("is-front", index === 0);
+    });
+
+    setInterval(() => {
+      heroImages[heroIndex].classList.remove("is-front");
+
+      heroIndex = (heroIndex + 1) % heroImages.length;
+
+      heroImages[heroIndex].classList.add("is-front");
+    }, 2200);
+  }
+</script>
+
+</body>
+</html>
